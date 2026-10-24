@@ -96,3 +96,6 @@ export NVM_DIR="$HOME/.nvm"
 
 # Added by cua-driver-rs installer — see https://github.com/trycua/cua
 export PATH="/Users/liamellison/.local/bin:$PATH"
+
+# Added by Devin
+export PATH="/Users/liamellison/.codeium/windsurf/bin:$PATH"
